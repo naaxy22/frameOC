@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <OutputType>WinExe</OutputType>
+    <AssemblyName>frameOC</AssemblyName>
+    <RootNamespace>FrameOC</RootNamespace>
+    <LangVersion>7.3</LangVersion>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+    <ApplicationIcon>icona.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <GenerateTargetFrameworkAttribute>false</GenerateTargetFrameworkAttribute>
+    <EnableDefaultItems>false</EnableDefaultItems>
+    <Deterministic>true</Deterministic>
+    <DebugType>none</DebugType>
+    <AutoGenerateBindingRedirects>false</AutoGenerateBindingRedirects>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="*.cs" />
+    <EmbeddedResource Include="dati.xml;finestra.xaml;intro.xaml;stile.xaml;icona.ico;logo.png;slogan.txt;LICENZE.txt" LogicalName="%(Filename)%(Extension)" />
+    <EmbeddedResource Include="lang\*.txt" LogicalName="lang.%(Filename).txt" WithCulture="false" />
+    <Reference Include="PresentationCore;PresentationFramework;WindowsBase;System.Xaml;UIAutomationTypes;UIAutomationProvider;System.Management;System.Runtime.Serialization;System.Xml.Linq" />
+  </ItemGroup>
+</Project>

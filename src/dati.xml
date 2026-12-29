@@ -1,0 +1,462 @@
+<dati>
+  <voce pagina="Game" id="windowed" etichetta="lat" consigliata="1" build="22557" tipo="dx">
+    <reg chiave="HKCU:\Software\Microsoft\DirectX\UserGpuPreferences" nome="DirectXUserGlobalSettings" tipo="String" />
+  </voce>
+  <voce pagina="Game" id="gamemode" etichetta="stab" consigliata="1" build="0">
+    <reg chiave="HKCU:\Software\Microsoft\GameBar" nome="AutoGameModeEnabled" tipo="DWord" valore="1" />
+  </voce>
+  <voce pagina="Game" id="dvr" etichetta="stab" consigliata="1" build="0">
+    <reg chiave="HKCU:\Software\Microsoft\Windows\CurrentVersion\GameDVR" nome="HistoricalCaptureEnabled" tipo="DWord" valore="0" />
+  </voce>
+  <voce pagina="Game" id="power" etichetta="stab" consigliata="1" build="0" tipo="power" />
+  <voce pagina="Game" id="mouse" etichetta="prec" consigliata="1" build="0" tipo="mouse">
+    <reg chiave="HKCU:\Control Panel\Mouse" nome="MouseSpeed" tipo="String" valore="0" />
+    <reg chiave="HKCU:\Control Panel\Mouse" nome="MouseThreshold1" tipo="String" valore="0" />
+    <reg chiave="HKCU:\Control Panel\Mouse" nome="MouseThreshold2" tipo="String" valore="0" />
+  </voce>
+  <voce pagina="Game" id="sticky" etichetta="comf" consigliata="1" build="0">
+    <reg chiave="HKCU:\Control Panel\Accessibility\StickyKeys" nome="Flags" tipo="String" valore="506" />
+  </voce>
+  <voce pagina="Game" id="toast" etichetta="comf" consigliata="0" build="0">
+    <reg chiave="HKCU:\Software\Microsoft\Windows\CurrentVersion\PushNotifications" nome="ToastEnabled" tipo="DWord" valore="0" />
+  </voce>
+  <voce pagina="Game" id="hags" etichetta="test" consigliata="0" build="19041" dopo="pc">
+    <reg chiave="HKLM:\SYSTEM\CurrentControlSet\Control\GraphicsDrivers" nome="HwSchMode" tipo="DWord" valore="2" />
+  </voce>
+  <voce pagina="Game" id="mpo" etichetta="test" consigliata="0" build="0" dopo="pc">
+    <reg chiave="HKLM:\SOFTWARE\Microsoft\Windows\Dwm" nome="OverlayTestMode" tipo="DWord" valore="5" />
+  </voce>
+  <voce pagina="Game" id="timer" etichetta="test" consigliata="0" build="22000" dopo="pc">
+    <reg chiave="HKLM:\SYSTEM\CurrentControlSet\Control\Session Manager\kernel" nome="GlobalTimerResolutionRequests" tipo="DWord" valore="1" />
+  </voce>
+  <voce pagina="Game" id="ultimate" etichetta="stab" consigliata="0" build="0" tipo="ultimate" />
+  <voce pagina="Game" id="mmcss" etichetta="test" consigliata="0" build="0" dopo="pc">
+    <reg chiave="HKLM:\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Multimedia\SystemProfile\Tasks\Games" nome="Scheduling Category" tipo="String" valore="High" />
+  </voce>
+  <voce pagina="Game" id="prisep" etichetta="test" consigliata="0" build="0" dopo="pc">
+    <reg chiave="HKLM:\SYSTEM\CurrentControlSet\Control\PriorityControl" nome="Win32PrioritySeparation" tipo="DWord" valore="38" />
+  </voce>
+  <voce pagina="Game" id="sysresp" etichetta="test" consigliata="0" build="0" dopo="pc">
+    <reg chiave="HKLM:\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Multimedia\SystemProfile" nome="SystemResponsiveness" tipo="DWord" valore="10" />
+  </voce>
+  <voce pagina="Game" id="hvci" etichetta="risk" consigliata="0" build="0" dopo="pc" tipo="hvci">
+    <reg chiave="HKLM:\SYSTEM\CurrentControlSet\Control\DeviceGuard\Scenarios\HypervisorEnforcedCodeIntegrity" nome="Enabled" tipo="DWord" valore="0" />
+  </voce>
+  <voce pagina="Game" id="throttling" etichetta="stab" consigliata="0" build="17134" dopo="pc">
+    <reg chiave="HKLM:\SYSTEM\CurrentControlSet\Control\Power\PowerThrottling" nome="PowerThrottlingOff" tipo="DWord" valore="1" />
+  </voce>
+  <voce pagina="Game" id="msi" etichetta="test" consigliata="0" build="0" dopo="pc" tipo="msi" />
+  <voce pagina="Game" id="usbsusp" etichetta="stab" consigliata="0" build="0" dopo="pc">
+    <reg chiave="HKLM:\SYSTEM\CurrentControlSet\Services\USB" nome="DisableSelectiveSuspend" tipo="DWord" valore="1" />
+  </voce>
+  <voce pagina="Game" id="mitig" etichetta="risk" consigliata="0" build="0" dopo="pc" tipo="mitig">
+    <reg chiave="HKLM:\SYSTEM\CurrentControlSet\Control\Session Manager\Memory Management" nome="FeatureSettingsOverride" tipo="DWord" valore="3" />
+    <reg chiave="HKLM:\SYSTEM\CurrentControlSet\Control\Session Manager\Memory Management" nome="FeatureSettingsOverrideMask" tipo="DWord" valore="3" />
+  </voce>
+  <voce pagina="Game" id="xbox" etichetta="test" consigliata="0" build="0" dopo="pc">
+    <reg chiave="HKLM:\SYSTEM\CurrentControlSet\Services\XblAuthManager" nome="Start" tipo="DWord" valore="4" servizio="1" />
+    <reg chiave="HKLM:\SYSTEM\CurrentControlSet\Services\XblGameSave" nome="Start" tipo="DWord" valore="4" servizio="1" />
+    <reg chiave="HKLM:\SYSTEM\CurrentControlSet\Services\XboxNetApiSvc" nome="Start" tipo="DWord" valore="4" servizio="1" />
+  </voce>
+  <voce pagina="Sys" id="services" etichetta="bg" consigliata="1" build="0" dopo="pc">
+    <reg chiave="HKLM:\SYSTEM\CurrentControlSet\Services\MapsBroker" nome="Start" tipo="DWord" valore="3" servizio="1" />
+    <reg chiave="HKLM:\SYSTEM\CurrentControlSet\Services\StorSvc" nome="Start" tipo="DWord" valore="3" servizio="1" />
+  </voce>
+  <voce pagina="Sys" id="svchost" etichetta="test" consigliata="0" build="0" dopo="pc">
+    <reg chiave="HKLM:\SYSTEM\CurrentControlSet\Control" nome="SvcHostSplitThresholdInKB" tipo="DWord" valore="268435456" />
+  </voce>
+  <voce pagina="Sys" id="consumer" etichetta="bg" consigliata="1" build="0">
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows\CloudContent" nome="DisableWindowsConsumerFeatures" tipo="DWord" valore="1" />
+  </voce>
+  <voce pagina="Sys" id="bgapps" etichetta="bg" consigliata="0" build="0">
+    <reg chiave="HKCU:\Software\Microsoft\Windows\CurrentVersion\BackgroundAccessApplications" nome="GlobalUserDisabled" tipo="DWord" valore="1" />
+  </voce>
+  <voce pagina="Sys" id="edgebg" etichetta="mem" consigliata="0" build="0">
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Edge" nome="StartupBoostEnabled" tipo="DWord" valore="0" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Edge" nome="BackgroundModeEnabled" tipo="DWord" valore="0" />
+  </voce>
+  <voce pagina="Sys" id="widgets" etichetta="mem" consigliata="0" build="22000" dopo="pc">
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Dsh" nome="AllowNewsAndInterests" tipo="DWord" valore="0" />
+  </voce>
+  <voce pagina="Sys" id="hiber" etichetta="space" consigliata="0" build="0" tipo="hiber">
+    <reg chiave="HKLM:\SYSTEM\CurrentControlSet\Control\Power" nome="HibernateEnabled" tipo="DWord" valore="0" />
+  </voce>
+  <voce pagina="Sys" id="search" etichetta="disk" consigliata="0" build="0" dopo="pc">
+    <reg chiave="HKLM:\SYSTEM\CurrentControlSet\Services\WSearch" nome="Start" tipo="DWord" valore="4" servizio="1" />
+  </voce>
+  <voce pagina="Sys" id="enhanced" etichetta="search" consigliata="0" build="22000" dopo="pc">
+    <reg chiave="HKLM:\SOFTWARE\Microsoft\Windows Search" nome="EnableFindMyFiles" tipo="DWord" valore="1" />
+  </voce>
+  <voce pagina="Sys" id="folders" etichetta="disk" consigliata="0" build="0" dopo="explorer">
+    <reg chiave="HKCU:\Software\Classes\Local Settings\Software\Microsoft\Windows\Shell\Bags\AllFolders\Shell" nome="FolderType" tipo="String" valore="NotSpecified" />
+  </voce>
+  <voce pagina="Sys" id="devapps" etichetta="clean" consigliata="0" build="0">
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows\Device Metadata" nome="PreventDeviceMetadataFromNetwork" tipo="DWord" valore="1" />
+  </voce>
+  <voce pagina="Sys" id="wpbt" etichetta="clean" consigliata="0" build="0" dopo="pc">
+    <reg chiave="HKLM:\SYSTEM\CurrentControlSet\Control\Session Manager" nome="DisableWpbtExecution" tipo="DWord" valore="1" />
+  </voce>
+  <voce pagina="Sys" id="wer" etichetta="bg" consigliata="0" build="0" dopo="pc">
+    <reg chiave="HKLM:\SYSTEM\CurrentControlSet\Services\WerSvc" nome="Start" tipo="DWord" valore="4" servizio="1" />
+  </voce>
+  <voce pagina="Sys" id="bluetooth" etichetta="bg" consigliata="0" build="0" dopo="pc">
+    <reg chiave="HKLM:\SYSTEM\CurrentControlSet\Services\bthserv" nome="Start" tipo="DWord" valore="4" servizio="1" />
+  </voce>
+  <voce pagina="Sys" id="lighting" etichetta="bg" consigliata="0" build="22631">
+    <reg chiave="HKCU:\Software\Microsoft\Lighting" nome="AmbientLightingEnabled" tipo="DWord" valore="0" />
+    <reg chiave="HKCU:\Software\Microsoft\Lighting" nome="ControlledByForegroundApp" tipo="DWord" valore="0" />
+  </voce>
+  <voce pagina="Sys" id="share" etichetta="bg" consigliata="1" build="0">
+    <reg chiave="HKCU:\Software\Microsoft\Windows\CurrentVersion\CDP" nome="RomeSdkChannelUserAuthzPolicy" tipo="DWord" valore="0" />
+    <reg chiave="HKCU:\Software\Microsoft\Windows\CurrentVersion\CDP" nome="CdpSessionUserAuthzPolicy" tipo="DWord" valore="0" />
+  </voce>
+  <voce pagina="Sys" id="storage" etichetta="bg" consigliata="0" build="0">
+    <reg chiave="HKCU:\Software\Microsoft\Windows\CurrentVersion\StorageSense\Parameters\StoragePolicy" nome="01" tipo="DWord" valore="0" />
+  </voce>
+  <voce pagina="Sys" id="updates" etichetta="bg" consigliata="0" build="0">
+    <reg chiave="HKLM:\SOFTWARE\Microsoft\WindowsUpdate\UX\Settings" nome="IsContinuousInnovationOptedIn" tipo="DWord" valore="0" />
+    <reg chiave="HKLM:\SOFTWARE\Microsoft\WindowsUpdate\UX\Settings" nome="AllowMUUpdateService" tipo="DWord" valore="0" />
+    <reg chiave="HKLM:\SOFTWARE\Microsoft\WindowsUpdate\UX\Settings" nome="IsExpedited" tipo="DWord" valore="0" />
+    <reg chiave="HKLM:\SOFTWARE\Microsoft\WindowsUpdate\UX\Settings" nome="AllowAutoWindowsUpdateDownloadOverMeteredNetwork" tipo="DWord" valore="0" />
+    <reg chiave="HKLM:\SOFTWARE\Microsoft\WindowsUpdate\UX\Settings" nome="RestartNotificationsAllowed2" tipo="DWord" valore="0" />
+  </voce>
+  <voce pagina="Sys" id="pca" etichetta="bg" consigliata="0" build="0" dopo="pc">
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows\AppCompat" nome="DisablePCA" tipo="DWord" valore="1" />
+  </voce>
+  <voce pagina="Sys" id="maint" etichetta="bg" consigliata="0" build="0" dopo="pc">
+    <reg chiave="HKLM:\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Schedule\Maintenance" nome="MaintenanceDisabled" tipo="DWord" valore="1" />
+  </voce>
+  <voce pagina="Sys" id="tasks" etichetta="bg" consigliata="0" build="0" tipo="tasks" />
+  <voce pagina="Sys" id="ntfs" etichetta="disk" consigliata="0" build="17134" dopo="pc">
+    <reg chiave="HKLM:\SYSTEM\CurrentControlSet\Control\FileSystem" nome="NtfsDisableLastAccessUpdate" tipo="DWord" valore="2147483649" />
+  </voce>
+  <voce pagina="Sys" id="chromebg" etichetta="mem" consigliata="0" build="0">
+    <reg chiave="HKLM:\SOFTWARE\Policies\Google\Chrome" nome="BackgroundModeEnabled" tipo="DWord" valore="0" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\BraveSoftware\Brave" nome="BackgroundModeEnabled" tipo="DWord" valore="0" />
+  </voce>
+  <voce pagina="Sys" id="browsergpu" etichetta="test" consigliata="0" build="0">
+    <reg chiave="HKLM:\SOFTWARE\Policies\Google\Chrome" nome="HardwareAccelerationModeEnabled" tipo="DWord" valore="0" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\BraveSoftware\Brave" nome="HardwareAccelerationModeEnabled" tipo="DWord" valore="0" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Edge" nome="HardwareAccelerationModeEnabled" tipo="DWord" valore="0" />
+  </voce>
+  <voce pagina="Sys" id="onedrive" etichetta="bg" consigliata="0" build="0" dopo="pc">
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows\OneDrive" nome="DisableFileSyncNGSC" tipo="DWord" valore="1" />
+  </voce>
+  <voce pagina="Val" id="valgpu" etichetta="fps" consigliata="1" build="17134" tipo="valgpu" />
+  <voce pagina="Val" id="gamebarbg" etichetta="bg" consigliata="0" build="0">
+    <reg chiave="HKCU:\Software\Microsoft\Windows\CurrentVersion\BackgroundAccessApplications\Microsoft.XboxGamingOverlay_8wekyb3d8bbwe" nome="Disabled" tipo="DWord" valore="1" />
+    <reg chiave="HKCU:\Software\Microsoft\Windows\CurrentVersion\BackgroundAccessApplications\Microsoft.XboxGamingOverlay_8wekyb3d8bbwe" nome="DisabledByUser" tipo="DWord" valore="1" />
+  </voce>
+  <voce pagina="Val" id="valfso" etichetta="test" consigliata="0" build="0" tipo="valfso" />
+  <voce pagina="Net" id="delivery" etichetta="" consigliata="1" build="0">
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows\DeliveryOptimization" nome="DODownloadMode" tipo="DWord" valore="0" />
+  </voce>
+  <voce pagina="Net" id="upcap" etichetta="" consigliata="0" build="17134">
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows\DeliveryOptimization" nome="DOPercentageMaxBackgroundBandwidth" tipo="DWord" valore="10" />
+  </voce>
+  <voce pagina="Net" id="nicsleep" etichetta="" consigliata="0" build="0" dopo="pc" tipo="sleep" />
+  <voce pagina="Net" id="eee" etichetta="" consigliata="0" build="0" dopo="pc" tipo="nic:*EEE,EnableGreenEthernet" />
+  <voce pagina="Net" id="wifi5" etichetta="test" consigliata="0" build="0" dopo="pc" tipo="wifi5" />
+  <voce pagina="Net" id="dns" etichetta="" consigliata="0" build="0" tipo="dns" />
+  <voce pagina="Net" id="ipv4" etichetta="test" consigliata="0" build="0" dopo="pc">
+    <reg chiave="HKLM:\SYSTEM\CurrentControlSet\Services\Tcpip6\Parameters" nome="DisabledComponents" tipo="DWord" valore="32" />
+  </voce>
+  <voce pagina="Net" id="dscp" etichetta="test" consigliata="0" build="0" dopo="pc">
+    <reg chiave="HKLM:\SYSTEM\CurrentControlSet\Services\Tcpip\QoS" nome="Do not use NLA" tipo="String" valore="1" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows\QoS\frameOC Fortnite" nome="Version" tipo="String" valore="1.0" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows\QoS\frameOC Fortnite" nome="Application Name" tipo="String" valore="FortniteClient-Win64-Shipping.exe" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows\QoS\frameOC Fortnite" nome="Protocol" tipo="String" valore="UDP" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows\QoS\frameOC Fortnite" nome="Local Port" tipo="String" valore="*" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows\QoS\frameOC Fortnite" nome="Local IP" tipo="String" valore="*" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows\QoS\frameOC Fortnite" nome="Local IP Prefix Length" tipo="String" valore="*" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows\QoS\frameOC Fortnite" nome="Remote Port" tipo="String" valore="*" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows\QoS\frameOC Fortnite" nome="Remote IP" tipo="String" valore="*" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows\QoS\frameOC Fortnite" nome="Remote IP Prefix Length" tipo="String" valore="*" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows\QoS\frameOC Fortnite" nome="DSCP Value" tipo="String" valore="46" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows\QoS\frameOC Fortnite" nome="Throttle Rate" tipo="String" valore="-1" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows\QoS\frameOC Valorant" nome="Version" tipo="String" valore="1.0" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows\QoS\frameOC Valorant" nome="Application Name" tipo="String" valore="VALORANT-Win64-Shipping.exe" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows\QoS\frameOC Valorant" nome="Protocol" tipo="String" valore="UDP" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows\QoS\frameOC Valorant" nome="Local Port" tipo="String" valore="*" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows\QoS\frameOC Valorant" nome="Local IP" tipo="String" valore="*" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows\QoS\frameOC Valorant" nome="Local IP Prefix Length" tipo="String" valore="*" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows\QoS\frameOC Valorant" nome="Remote Port" tipo="String" valore="*" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows\QoS\frameOC Valorant" nome="Remote IP" tipo="String" valore="*" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows\QoS\frameOC Valorant" nome="Remote IP Prefix Length" tipo="String" valore="*" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows\QoS\frameOC Valorant" nome="DSCP Value" tipo="String" valore="46" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows\QoS\frameOC Valorant" nome="Throttle Rate" tipo="String" valore="-1" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows\QoS\frameOC CS2" nome="Version" tipo="String" valore="1.0" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows\QoS\frameOC CS2" nome="Application Name" tipo="String" valore="cs2.exe" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows\QoS\frameOC CS2" nome="Protocol" tipo="String" valore="UDP" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows\QoS\frameOC CS2" nome="Local Port" tipo="String" valore="*" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows\QoS\frameOC CS2" nome="Local IP" tipo="String" valore="*" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows\QoS\frameOC CS2" nome="Local IP Prefix Length" tipo="String" valore="*" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows\QoS\frameOC CS2" nome="Remote Port" tipo="String" valore="*" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows\QoS\frameOC CS2" nome="Remote IP" tipo="String" valore="*" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows\QoS\frameOC CS2" nome="Remote IP Prefix Length" tipo="String" valore="*" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows\QoS\frameOC CS2" nome="DSCP Value" tipo="String" valore="46" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows\QoS\frameOC CS2" nome="Throttle Rate" tipo="String" valore="-1" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows\QoS\frameOC Warzone" nome="Version" tipo="String" valore="1.0" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows\QoS\frameOC Warzone" nome="Application Name" tipo="String" valore="cod.exe" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows\QoS\frameOC Warzone" nome="Protocol" tipo="String" valore="UDP" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows\QoS\frameOC Warzone" nome="Local Port" tipo="String" valore="*" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows\QoS\frameOC Warzone" nome="Local IP" tipo="String" valore="*" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows\QoS\frameOC Warzone" nome="Local IP Prefix Length" tipo="String" valore="*" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows\QoS\frameOC Warzone" nome="Remote Port" tipo="String" valore="*" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows\QoS\frameOC Warzone" nome="Remote IP" tipo="String" valore="*" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows\QoS\frameOC Warzone" nome="Remote IP Prefix Length" tipo="String" valore="*" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows\QoS\frameOC Warzone" nome="DSCP Value" tipo="String" valore="46" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows\QoS\frameOC Warzone" nome="Throttle Rate" tipo="String" valore="-1" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows\QoS\frameOC Apex" nome="Version" tipo="String" valore="1.0" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows\QoS\frameOC Apex" nome="Application Name" tipo="String" valore="r5apex_dx12.exe" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows\QoS\frameOC Apex" nome="Protocol" tipo="String" valore="UDP" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows\QoS\frameOC Apex" nome="Local Port" tipo="String" valore="*" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows\QoS\frameOC Apex" nome="Local IP" tipo="String" valore="*" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows\QoS\frameOC Apex" nome="Local IP Prefix Length" tipo="String" valore="*" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows\QoS\frameOC Apex" nome="Remote Port" tipo="String" valore="*" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows\QoS\frameOC Apex" nome="Remote IP" tipo="String" valore="*" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows\QoS\frameOC Apex" nome="Remote IP Prefix Length" tipo="String" valore="*" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows\QoS\frameOC Apex" nome="DSCP Value" tipo="String" valore="46" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows\QoS\frameOC Apex" nome="Throttle Rate" tipo="String" valore="-1" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows\QoS\frameOC Rocket League" nome="Version" tipo="String" valore="1.0" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows\QoS\frameOC Rocket League" nome="Application Name" tipo="String" valore="RocketLeague.exe" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows\QoS\frameOC Rocket League" nome="Protocol" tipo="String" valore="UDP" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows\QoS\frameOC Rocket League" nome="Local Port" tipo="String" valore="*" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows\QoS\frameOC Rocket League" nome="Local IP" tipo="String" valore="*" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows\QoS\frameOC Rocket League" nome="Local IP Prefix Length" tipo="String" valore="*" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows\QoS\frameOC Rocket League" nome="Remote Port" tipo="String" valore="*" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows\QoS\frameOC Rocket League" nome="Remote IP" tipo="String" valore="*" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows\QoS\frameOC Rocket League" nome="Remote IP Prefix Length" tipo="String" valore="*" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows\QoS\frameOC Rocket League" nome="DSCP Value" tipo="String" valore="46" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows\QoS\frameOC Rocket League" nome="Throttle Rate" tipo="String" valore="-1" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows\QoS\frameOC LoL" nome="Version" tipo="String" valore="1.0" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows\QoS\frameOC LoL" nome="Application Name" tipo="String" valore="League of Legends.exe" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows\QoS\frameOC LoL" nome="Protocol" tipo="String" valore="UDP" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows\QoS\frameOC LoL" nome="Local Port" tipo="String" valore="*" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows\QoS\frameOC LoL" nome="Local IP" tipo="String" valore="*" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows\QoS\frameOC LoL" nome="Local IP Prefix Length" tipo="String" valore="*" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows\QoS\frameOC LoL" nome="Remote Port" tipo="String" valore="*" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows\QoS\frameOC LoL" nome="Remote IP" tipo="String" valore="*" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows\QoS\frameOC LoL" nome="Remote IP Prefix Length" tipo="String" valore="*" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows\QoS\frameOC LoL" nome="DSCP Value" tipo="String" valore="46" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows\QoS\frameOC LoL" nome="Throttle Rate" tipo="String" valore="-1" />
+  </voce>
+  <voce pagina="Net" id="nagle" etichetta="test" consigliata="0" build="0" dopo="pc" tipo="nagle" />
+  <voce pagina="Net" id="intmod" etichetta="test" consigliata="0" build="0" dopo="pc" tipo="nic:*InterruptModeration" />
+  <voce pagina="Net" id="rsc" etichetta="test" consigliata="0" build="0" dopo="pc" tipo="nic:*RscIPv4,*RscIPv6,*UdpRsc" />
+  <voce pagina="Net" id="lso" etichetta="test" consigliata="0" build="0" dopo="pc" tipo="nic:*LsoV2IPv4,*LsoV2IPv6" />
+  <voce pagina="Net" id="nicflow" etichetta="test" consigliata="0" build="0" dopo="pc" tipo="nic:*FlowControl" />
+  <voce pagina="Net" id="netthr" etichetta="test" consigliata="0" build="0" dopo="pc">
+    <reg chiave="HKLM:\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Multimedia\SystemProfile" nome="NetworkThrottlingIndex" tipo="DWord" valore="4294967295" />
+  </voce>
+  <voce pagina="Priv" id="telemetry" etichetta="priv" consigliata="1" build="0" dopo="pc">
+    <reg chiave="HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\DataCollection" nome="AllowTelemetry" tipo="DWord" valore="0" />
+    <reg chiave="HKCU:\Software\Microsoft\Windows\CurrentVersion\AdvertisingInfo" nome="Enabled" tipo="DWord" valore="0" />
+    <reg chiave="HKCU:\Software\Microsoft\Windows\CurrentVersion\Privacy" nome="TailoredExperiencesWithDiagnosticDataEnabled" tipo="DWord" valore="0" />
+    <reg chiave="HKCU:\Software\Microsoft\Siuf\Rules" nome="NumberOfSIUFInPeriod" tipo="DWord" valore="0" />
+    <reg chiave="HKLM:\SYSTEM\CurrentControlSet\Services\DiagTrack" nome="Start" tipo="DWord" valore="4" servizio="1" />
+  </voce>
+  <voce pagina="Priv" id="typing" etichetta="priv" consigliata="1" build="0">
+    <reg chiave="HKCU:\Software\Microsoft\Speech_OneCore\Settings\OnlineSpeechPrivacy" nome="HasAccepted" tipo="DWord" valore="0" />
+    <reg chiave="HKCU:\Software\Microsoft\Input\TIPC" nome="Enabled" tipo="DWord" valore="0" />
+    <reg chiave="HKCU:\Software\Microsoft\InputPersonalization" nome="RestrictImplicitInkCollection" tipo="DWord" valore="1" />
+    <reg chiave="HKCU:\Software\Microsoft\InputPersonalization" nome="RestrictImplicitTextCollection" tipo="DWord" valore="1" />
+    <reg chiave="HKCU:\Software\Microsoft\InputPersonalization\TrainedDataStore" nome="HarvestContacts" tipo="DWord" valore="0" />
+  </voce>
+  <voce pagina="Priv" id="activity" etichetta="priv" consigliata="1" build="0">
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows\System" nome="PublishUserActivities" tipo="DWord" valore="0" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows\System" nome="UploadUserActivities" tipo="DWord" valore="0" />
+  </voce>
+  <voce pagina="Priv" id="bing" etichetta="priv" consigliata="1" build="0" dopo="explorer">
+    <reg chiave="HKCU:\Software\Microsoft\Windows\CurrentVersion\Search" nome="BingSearchEnabled" tipo="DWord" valore="0" />
+  </voce>
+  <voce pagina="Priv" id="recall" etichetta="priv" consigliata="0" build="22621" dopo="pc">
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows\WindowsAI" nome="DisableAIDataAnalysis" tipo="DWord" valore="1" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\WindowsNotepad" nome="DisableAIFeatures" tipo="DWord" valore="1" />
+  </voce>
+  <voce pagina="Priv" id="edgeads" etichetta="priv" consigliata="0" build="0">
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Edge" nome="PersonalizationReportingEnabled" tipo="DWord" valore="0" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Edge" nome="ShowRecommendationsEnabled" tipo="DWord" valore="0" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Edge" nome="EdgeShoppingAssistantEnabled" tipo="DWord" valore="0" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Edge" nome="ShowMicrosoftRewards" tipo="DWord" valore="0" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Edge" nome="DefaultBrowserSettingsCampaignEnabled" tipo="DWord" valore="0" />
+  </voce>
+  <voce pagina="Priv" id="location" etichetta="priv" consigliata="0" build="0">
+    <reg chiave="HKLM:\Software\Microsoft\Windows\CurrentVersion\CapabilityAccessManager\ConsentStore\location" nome="Value" tipo="String" valore="Deny" />
+  </voce>
+  <voce pagina="Priv" id="general" etichetta="priv" consigliata="1" build="0">
+    <reg chiave="HKCU:\Control Panel\International\User Profile" nome="HttpAcceptLanguageOptOut" tipo="DWord" valore="1" />
+    <reg chiave="HKCU:\Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced" nome="Start_TrackProgs" tipo="DWord" valore="0" />
+    <reg chiave="HKCU:\Software\Microsoft\Windows\CurrentVersion\ContentDeliveryManager" nome="SubscribedContent-338393Enabled" tipo="DWord" valore="0" />
+    <reg chiave="HKCU:\Software\Microsoft\Windows\CurrentVersion\ContentDeliveryManager" nome="SubscribedContent-353694Enabled" tipo="DWord" valore="0" />
+    <reg chiave="HKCU:\Software\Microsoft\Windows\CurrentVersion\ContentDeliveryManager" nome="SubscribedContent-353696Enabled" tipo="DWord" valore="0" />
+  </voce>
+  <voce pagina="Priv" id="searchperm" etichetta="priv" consigliata="1" build="0">
+    <reg chiave="HKCU:\Software\Microsoft\Windows\CurrentVersion\SearchSettings" nome="IsMSACloudSearchEnabled" tipo="DWord" valore="0" />
+    <reg chiave="HKCU:\Software\Microsoft\Windows\CurrentVersion\SearchSettings" nome="IsAADCloudSearchEnabled" tipo="DWord" valore="0" />
+    <reg chiave="HKCU:\Software\Microsoft\Windows\CurrentVersion\SearchSettings" nome="IsDeviceSearchHistoryEnabled" tipo="DWord" valore="0" />
+    <reg chiave="HKCU:\Software\Microsoft\Windows\CurrentVersion\SearchSettings" nome="IsDynamicSearchBoxEnabled" tipo="DWord" valore="0" />
+  </voce>
+  <voce pagina="Priv" id="apptel" etichetta="priv" consigliata="1" build="0" dopo="pc">
+    <reg chiave="HKCU:\Software\Policies\Microsoft\office\common\clienttelemetry" nome="sendtelemetry" tipo="DWord" valore="3" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\VisualStudio\SQM" nome="OptIn" tipo="DWord" valore="0" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Google\Chrome" nome="MetricsReportingEnabled" tipo="DWord" valore="0" />
+    <reg chiave="HKLM:\SOFTWARE\Policies\Mozilla\Firefox" nome="DisableTelemetry" tipo="DWord" valore="1" />
+    <reg chiave="HKLM:\SYSTEM\CurrentControlSet\Services\NvTelemetryContainer" nome="Start" tipo="DWord" valore="4" servizio="1" />
+  </voce>
+  <voce pagina="Priv" id="harden" etichetta="priv" consigliata="0" build="0" dopo="pc">
+    <reg chiave="HKLM:\SOFTWARE\Policies\Microsoft\Windows NT\DNSClient" nome="EnableMulticast" tipo="DWord" valore="0" />
+    <reg chiave="HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\Explorer" nome="NoDriveTypeAutoRun" tipo="DWord" valore="255" />
+    <reg chiave="HKLM:\SYSTEM\CurrentControlSet\Control\Remote Assistance" nome="fAllowToGetHelp" tipo="DWord" valore="0" />
+  </voce>
+  <voce pagina="Look" id="visual" etichetta="speed" consigliata="0" build="0" dopo="explorer">
+    <reg chiave="HKCU:\Control Panel\Desktop\WindowMetrics" nome="MinAnimate" tipo="String" valore="0" />
+    <reg chiave="HKCU:\Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced" nome="TaskbarAnimations" tipo="DWord" valore="0" />
+    <reg chiave="HKCU:\Software\Microsoft\Windows\CurrentVersion\Themes\Personalize" nome="EnableTransparency" tipo="DWord" valore="0" />
+  </voce>
+  <voce pagina="Look" id="visualmin" etichetta="speed" consigliata="0" build="0" dopo="pc">
+    <reg chiave="HKCU:\Software\Microsoft\Windows\CurrentVersion\Explorer\VisualEffects" nome="VisualFXSetting" tipo="DWord" valore="3" />
+    <reg chiave="HKCU:\Control Panel\Desktop" nome="UserPreferencesMask" tipo="Binary" valore="144 18 3 128 16 0 0 0" />
+    <reg chiave="HKCU:\Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced" nome="ListviewAlphaSelect" tipo="DWord" valore="0" />
+    <reg chiave="HKCU:\Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced" nome="ListviewShadow" tipo="DWord" valore="0" />
+    <reg chiave="HKCU:\Software\Microsoft\Windows\DWM" nome="EnableAeroPeek" tipo="DWord" valore="0" />
+  </voce>
+  <voce pagina="Look" id="menudelay" etichetta="speed" consigliata="1" build="0">
+    <reg chiave="HKCU:\Control Panel\Desktop" nome="MenuShowDelay" tipo="String" valore="200" />
+  </voce>
+  <voce pagina="Look" id="keydelay" etichetta="speed" consigliata="0" build="0">
+    <reg chiave="HKCU:\Control Panel\Keyboard" nome="KeyboardDelay" tipo="String" valore="0" />
+  </voce>
+  <voce pagina="Look" id="endtask" etichetta="comf" consigliata="1" build="22631">
+    <reg chiave="HKCU:\Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced\TaskbarDeveloperSettings" nome="TaskbarEndTask" tipo="DWord" valore="1" />
+  </voce>
+  <voce pagina="Look" id="ext" etichetta="comf" consigliata="1" build="0" dopo="explorer">
+    <reg chiave="HKCU:\Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced" nome="HideFileExt" tipo="DWord" valore="0" />
+  </voce>
+  <voce pagina="Look" id="hidden" etichetta="comf" consigliata="0" build="0" dopo="explorer">
+    <reg chiave="HKCU:\Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced" nome="Hidden" tipo="DWord" valore="1" />
+  </voce>
+  <voce pagina="Look" id="classic" etichetta="comf" consigliata="0" build="22000" dopo="explorer" tipo="classic">
+    <reg chiave="HKCU:\Software\Classes\CLSID\{86ca1aa0-34aa-4e8b-a509-50c905bae2a2}\InprocServer32" nome="(default)" tipo="String" valore="" />
+  </voce>
+  <voce pagina="Look" id="dark" etichetta="look" consigliata="0" build="0" dopo="explorer">
+    <reg chiave="HKCU:\Software\Microsoft\Windows\CurrentVersion\Themes\Personalize" nome="AppsUseLightTheme" tipo="DWord" valore="0" />
+    <reg chiave="HKCU:\Software\Microsoft\Windows\CurrentVersion\Themes\Personalize" nome="SystemUsesLightTheme" tipo="DWord" valore="0" />
+  </voce>
+  <voce pagina="Look" id="left" etichetta="look" consigliata="0" build="22000" dopo="explorer">
+    <reg chiave="HKCU:\Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced" nome="TaskbarAl" tipo="DWord" valore="0" />
+  </voce>
+  <voce pagina="Look" id="buttons" etichetta="look" consigliata="0" build="0" dopo="explorer">
+    <reg chiave="HKCU:\Software\Microsoft\Windows\CurrentVersion\Search" nome="SearchboxTaskbarMode" tipo="DWord" valore="0" />
+    <reg chiave="HKCU:\Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced" nome="ShowTaskViewButton" tipo="DWord" valore="0" />
+  </voce>
+  <voce pagina="Look" id="homegal" etichetta="look" consigliata="0" build="22621" dopo="explorer">
+    <reg chiave="HKCU:\Software\Classes\CLSID\{f874310e-b6b7-47dc-bc84-b9e6b38f5903}" nome="System.IsPinnedToNameSpaceTree" tipo="DWord" valore="0" />
+    <reg chiave="HKCU:\Software\Classes\CLSID\{e88665ea-0e1c-4e20-9aa6-edcd0212c87c}" nome="System.IsPinnedToNameSpaceTree" tipo="DWord" valore="0" />
+    <reg chiave="HKCU:\Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced" nome="LaunchTo" tipo="DWord" valore="1" />
+  </voce>
+  <voce pagina="Look" id="startdelay" etichetta="speed" consigliata="0" build="0">
+    <reg chiave="HKCU:\Software\Microsoft\Windows\CurrentVersion\Explorer\Serialize" nome="StartupDelayInMSec" tipo="DWord" valore="0" />
+  </voce>
+  <voce pagina="Look" id="startclean" etichetta="clean" consigliata="1" build="0" dopo="explorer">
+    <reg chiave="HKCU:\Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced" nome="Start_IrisRecommendations" tipo="DWord" valore="0" />
+    <reg chiave="HKCU:\Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced" nome="Start_AccountNotifications" tipo="DWord" valore="0" />
+    <reg chiave="HKCU:\Software\Microsoft\Windows\CurrentVersion\ContentDeliveryManager" nome="SystemPaneSuggestionsEnabled" tipo="DWord" valore="0" />
+    <reg chiave="HKCU:\Software\Microsoft\Windows\CurrentVersion\ContentDeliveryManager" nome="SoftLandingEnabled" tipo="DWord" valore="0" />
+    <reg chiave="HKCU:\Software\Microsoft\Windows\CurrentVersion\ContentDeliveryManager" nome="SubscribedContent-338388Enabled" tipo="DWord" valore="0" />
+    <reg chiave="HKCU:\Software\Microsoft\Windows\CurrentVersion\ContentDeliveryManager" nome="SubscribedContent-338389Enabled" tipo="DWord" valore="0" />
+    <reg chiave="HKCU:\Software\Microsoft\Windows\CurrentVersion\ContentDeliveryManager" nome="SubscribedContent-310093Enabled" tipo="DWord" valore="0" />
+    <reg chiave="HKCU:\Software\Microsoft\Windows\CurrentVersion\ContentDeliveryManager" nome="RotatingLockScreenOverlayEnabled" tipo="DWord" valore="0" />
+    <reg chiave="HKCU:\Software\Microsoft\Windows\CurrentVersion\UserProfileEngagement" nome="ScoobeSystemSettingEnabled" tipo="DWord" valore="0" />
+  </voce>
+  <voce pagina="Look" id="photo" etichetta="look" consigliata="0" build="0">
+    <reg chiave="HKLM:\SOFTWARE\Microsoft\Windows Photo Viewer\Capabilities\FileAssociations" nome=".jpg" tipo="String" valore="PhotoViewer.FileAssoc.Tiff" />
+    <reg chiave="HKLM:\SOFTWARE\Microsoft\Windows Photo Viewer\Capabilities\FileAssociations" nome=".jpeg" tipo="String" valore="PhotoViewer.FileAssoc.Tiff" />
+    <reg chiave="HKLM:\SOFTWARE\Microsoft\Windows Photo Viewer\Capabilities\FileAssociations" nome=".png" tipo="String" valore="PhotoViewer.FileAssoc.Tiff" />
+    <reg chiave="HKLM:\SOFTWARE\Microsoft\Windows Photo Viewer\Capabilities\FileAssociations" nome=".bmp" tipo="String" valore="PhotoViewer.FileAssoc.Tiff" />
+    <reg chiave="HKLM:\SOFTWARE\Microsoft\Windows Photo Viewer\Capabilities\FileAssociations" nome=".gif" tipo="String" valore="PhotoViewer.FileAssoc.Tiff" />
+  </voce>
+  <voce pagina="Look" id="themelock" etichetta="look" consigliata="0" build="0">
+    <reg chiave="HKCU:\Software\Microsoft\Windows\CurrentVersion\Themes" nome="ThemeChangesDesktopIcons" tipo="DWord" valore="0" />
+    <reg chiave="HKCU:\Software\Microsoft\Windows\CurrentVersion\Themes" nome="ThemeChangesMousePointers" tipo="DWord" valore="0" />
+  </voce>
+  <app nome="Clipchamp.Clipchamp" testo="=Clipchamp" />
+  <app nome="Microsoft.BingNews" testo="news" />
+  <app nome="Microsoft.BingWeather" testo="weather" />
+  <app nome="Microsoft.BingSearch" testo="bing" />
+  <app nome="Microsoft.Copilot" testo="=Copilot" />
+  <app nome="Microsoft.GetHelp" testo="help" />
+  <app nome="Microsoft.WindowsFeedbackHub" testo="feedback" />
+  <app nome="Microsoft.MicrosoftSolitaireCollection" testo="solitaire" />
+  <app nome="Microsoft.MicrosoftOfficeHub" testo="office" />
+  <app nome="Microsoft.OutlookForWindows" testo="outlook" />
+  <app nome="MSTeams" testo="=Microsoft Teams" />
+  <app nome="Microsoft.Todos" testo="=Microsoft To Do" />
+  <app nome="Microsoft.PowerAutomateDesktop" testo="=Power Automate" />
+  <app nome="Microsoft.YourPhone" testo="phone" />
+  <app nome="Microsoft.Windows.DevHome" testo="=Dev Home" />
+  <app nome="Microsoft.ZuneVideo" testo="movies" />
+  <app nome="Microsoft.WindowsMaps" testo="maps" />
+  <app nome="MicrosoftCorporationII.QuickAssist" testo="assist" />
+  <app nome="Microsoft.MicrosoftStickyNotes" testo="notes" />
+  <guida pagina="ValTips" id="val.win" />
+  <guida pagina="ValTips" id="val.color" etichetta="vis" />
+  <guida pagina="ValTips" id="val.raw" etichetta="prec" />
+  <guida pagina="ValTips" id="val.corpse" etichetta="vis" />
+  <guida pagina="ValTips" id="val.full" etichetta="lat" />
+  <guida pagina="ValTips" id="val.cap" etichetta="stab" />
+  <guida pagina="ValTips" id="val.reflex" etichetta="lat" />
+  <guida pagina="ValTips" id="val.multi" etichetta="fps" />
+  <guida pagina="ValTips" id="val.low" etichetta="fps" />
+  <guida pagina="ValTips" id="val.vign" etichetta="lat" />
+  <guida pagina="ValTips" id="val.aa" etichetta="vis" />
+  <guida pagina="ValTips" id="val.sharp" etichetta="test" />
+  <guida pagina="ValTips" id="val.fx" etichetta="fps" />
+  <guida pagina="ValTips" id="val.stats" etichetta="ctrl" />
+  <guida pagina="NetTips" id="g.sqm" />
+  <guida pagina="NetTips" id="g.wifi" />
+  <guida pagina="NetTips" id="g.traffic" />
+  <guida pagina="Tips" id="hz" />
+  <guida pagina="Tips" id="reflex" />
+  <guida pagina="Tips" id="vsync" />
+  <guida pagina="Tips" id="lowgfx" />
+  <guida pagina="Tips" id="framegen" />
+  <guida pagina="Tips" id="mouse1000" />
+  <guida pagina="Tips" id="fullscreen" />
+  <guida pagina="Tips" id="ethernet" />
+  <guida pagina="Tips" id="dnd" etichetta="comf" />
+  <guida pagina="Gpu" id="ngl" etichetta="NVIDIA" />
+  <guida pagina="Gpu" id="ncache" etichetta="NVIDIA" />
+  <guida pagina="Gpu" id="nvsync" etichetta="NVIDIA" />
+  <guida pagina="Gpu" id="npower" etichetta="NVIDIA" />
+  <guida pagina="Gpu" id="nrefresh" etichetta="NVIDIA" />
+  <guida pagina="Gpu" id="nlow" etichetta="NVIDIA" />
+  <guida pagina="Gpu" id="ntex" etichetta="NVIDIA" />
+  <guida pagina="Gpu" id="naniso" etichetta="NVIDIA" />
+  <guida pagina="Gpu" id="ngamma" etichetta="NVIDIA" />
+  <guida pagina="Gpu" id="nrebuild" etichetta="NVIDIA" />
+  <guida pagina="Gpu" id="atex" etichetta="AMD" />
+  <guida pagina="Gpu" id="asurf" etichetta="AMD" />
+  <guida pagina="Gpu" id="atess" etichetta="AMD" />
+  <guida pagina="Gpu" id="aover" etichetta="AMD" />
+  <guida pagina="Gpu" id="xmp" etichetta="BIOS" />
+  <guida pagina="Gpu" id="hbw" etichetta="BIOS" />
+  <guida pagina="Gpu" id="rebar" etichetta="BIOS" />
+  <guida pagina="Gpu" id="smt" etichetta="BIOS" />
+  <guida pagina="Fort" id="fwin" etichetta="test" />
+  <guida pagina="Fort" id="fres" etichetta="vis" />
+  <guida pagina="Fort" id="fcolor" etichetta="vis" />
+  <guida pagina="Fort" id="fvsync" etichetta="lat" />
+  <guida pagina="Fort" id="fcap" etichetta="stab" />
+  <guida pagina="Fort" id="frender" etichetta="fps" />
+  <guida pagina="Fort" id="f3d" etichetta="fps" />
+  <guida pagina="Fort" id="fdyn" etichetta="vis" />
+  <guida pagina="Fort" id="fview" etichetta="vis" />
+  <guida pagina="Fort" id="ftex" etichetta="mem" />
+  <guida pagina="Fort" id="fmesh" etichetta="fps" />
+  <guida pagina="Fort" id="flow" etichetta="fps" />
+  <guida pagina="Fort" id="fshow" etichetta="ctrl" />
+  <guida pagina="Fort" id="freflex" etichetta="lat" />
+  <guida pagina="Fort" id="fstats" etichetta="bg" />
+  <guida pagina="Fort" id="freplay" etichetta="bg" />
+</dati>

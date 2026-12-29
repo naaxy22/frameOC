@@ -1,0 +1,35 @@
+<Window xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:f="clr-namespace:FrameOC;assembly=frameOC"
+        Title="frameOC" Width="1200" Height="820" MinWidth="720" MinHeight="520" WindowStartupLocation="CenterScreen" Background="{StaticResource Back}" FontFamily="{StaticResource Body}" FontSize="17" Foreground="{StaticResource Text}" UseLayoutRounding="True">
+  <Grid>
+    <ScrollViewer x:Name="PDisc" Visibility="Collapsed" VerticalScrollBarVisibility="Auto">
+      <f:NeonBorder MaxWidth="900" VerticalAlignment="Center" Margin="24" Padding="40,28" Radius="30" Line="1.5" Fill="#E6170B1F" Stroke="{StaticResource Neon}">
+        <StackPanel>
+          <Image x:Name="Logo" Width="60" Height="60" HorizontalAlignment="Left" Margin="0,0,0,14" RenderOptions.BitmapScalingMode="HighQuality"/>
+          <TextBlock Text="{{disc.title}}" Style="{StaticResource H1}" FontSize="34"/>
+          <TextBlock TextWrapping="Wrap" Margin="0,16,0,0" LineHeight="25" Text="{{disc.p1}}"/>
+          <TextBlock TextWrapping="Wrap" Margin="0,12,0,0" LineHeight="25" FontWeight="SemiBold" Text="{{disc.p2}}"/>
+          <TextBlock TextWrapping="Wrap" Margin="0,12,0,0" LineHeight="25" Text="{{disc.p3}}"/>
+          <f:NeonBorder Fill="{StaticResource Panel2}" Stroke="{StaticResource Rule}" Radius="18" Padding="22,16" Margin="0,22,0,0"><TextBlock TextWrapping="Wrap" LineHeight="25" Text="{{disc.box}}"/></f:NeonBorder>
+          <StackPanel Orientation="Horizontal" Margin="0,24,0,0">
+            <CheckBox x:Name="Accept" AutomationProperties.Name="{{disc.accept}}"/>
+            <TextBlock x:Name="AcceptText" Margin="14,0,0,0" VerticalAlignment="Center" Cursor="Hand" Text="{{disc.accept}}"/>
+          </StackPanel>
+          <WrapPanel Margin="0,22,0,0">
+            <Button x:Name="BtnGo" Style="{StaticResource Main}" Content="{{^disc.go}}" FontSize="15" Padding="34,13" IsEnabled="False" Margin="0,0,12,0"/>
+            <Button x:Name="BtnExit" Content="{{^disc.exit}}" FontSize="15" Padding="34,13" IsCancel="True"/>
+          </WrapPanel>
+        </StackPanel>
+      </f:NeonBorder>
+    </ScrollViewer>
+    <ScrollViewer x:Name="PLang" VerticalScrollBarVisibility="Auto">
+      <StackPanel MaxWidth="980" VerticalAlignment="Center" Margin="28">
+        <TextBlock x:Name="LTitle" Style="{StaticResource H1}" FontSize="38" HorizontalAlignment="Center" TextAlignment="Center"/>
+        <Rectangle RadiusX="1.5" RadiusY="1.5" Width="90" Height="3" Fill="{StaticResource Neon}" Margin="0,16"/>
+        <TextBlock x:Name="LSub" Style="{StaticResource Sub}" FontSize="16" HorizontalAlignment="Center" TextAlignment="Center" Margin="0,0,0,26"/>
+        <UniformGrid x:Name="LangGrid" Columns="4" FlowDirection="LeftToRight"/>
+        <Button x:Name="BtnLang" Style="{StaticResource Main}" FontSize="16" Padding="46,14" HorizontalAlignment="Center" Margin="0,26,0,0"/>
+      </StackPanel>
+    </ScrollViewer>
+    <Grid x:Name="PSplash" Visibility="Collapsed" Background="#07030C" ClipToBounds="True" FlowDirection="LeftToRight"/>
+  </Grid>
+</Window>
