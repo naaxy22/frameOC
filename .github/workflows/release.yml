@@ -1,0 +1,72 @@
+name: Release
+# Si avvia a mano: scheda Actions, Release, Run workflow
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+  id-token: write
+  attestations: write
+jobs:
+  build:
+    runs-on: windows-latest
+    defaults:
+      run:
+        shell: pwsh
+    steps:
+      # I file devono restare identici: niente conversione degli a capo
+      - run: git config --global core.autocrlf false
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 8.0.x
+      - name: Leggi la versione
+        id: v
+        run: |
+          $m = Select-String -Path src/Programma.cs -Pattern 'AssemblyFileVersion\("(\d+\.\d+\.\d+)'
+          "version=$($m.Matches[0].Groups[1].Value)" >> $env:GITHUB_OUTPUT
+      - name: Compila
+        run: dotnet build src/frameOC.csproj -c Release
+      - name: Controlla PresentMon
+        run: |
+          $h = (Get-FileHash strumenti/PresentMon-2.3.1-x64.exe -Algorithm SHA256).Hash
+          if ($h -ne '364E5D98D4D134BD54DD25C22ED2CA2F4883F8BC3ED6502BEE0C151E3436D30C') { throw 'PresentMon diverso da quello atteso' }
+      - name: Carica il file da firmare
+        id: up
+        uses: actions/upload-artifact@v4
+        with:
+          name: frameOC-non-firmato
+          path: src/bin/Release/net48/frameOC.exe
+          if-no-files-found: error
+      # Parte solo dopo l'approvazione di SignPath, quando SIGNPATH_ORG esiste fra le variabili del repository
+      - name: Firma con SignPath
+        if: vars.SIGNPATH_ORG != ''
+        uses: signpath/github-action-submit-signing-request@v3
+        with:
+          api-token: ${{ secrets.SIGNPATH_API_TOKEN }}
+          organization-id: ${{ vars.SIGNPATH_ORG }}
+          project-slug: ${{ vars.SIGNPATH_PROJECT }}
+          signing-policy-slug: ${{ vars.SIGNPATH_POLICY }}
+          github-artifact-id: ${{ steps.up.outputs.artifact-id }}
+          wait-for-completion: true
+          output-artifact-directory: firmato
+      - name: Prepara lo zip
+        env:
+          SIGNED: ${{ vars.SIGNPATH_ORG }}
+        run: |
+          New-Item -ItemType Directory pk/frameOC | Out-Null
+          $exe = if ($env:SIGNED) { 'firmato/frameOC.exe' } else { 'src/bin/Release/net48/frameOC.exe' }
+          if ($env:SIGNED -and (Get-AuthenticodeSignature $exe).Status -ne 'Valid') { throw 'Firma non valida' }
+          Copy-Item $exe, strumenti/PresentMon-2.3.1-x64.exe, src/LICENZE.txt, LICENSE, PRIVACY.md pk/frameOC
+          Compress-Archive pk/frameOC frameOC.zip
+          Get-FileHash pk/frameOC/frameOC.exe, frameOC.zip | ForEach-Object { "$($_.Hash)  $(Split-Path $_.Path -Leaf)" } | Set-Content SHA256.txt
+      # Prova pubblica che il file nasce da questo codice (non sostituisce la firma)
+      - uses: actions/attest-build-provenance@v2
+        with:
+          subject-path: |
+            frameOC.zip
+            pk/frameOC/frameOC.exe
+      - name: Crea la bozza della release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "v${{ steps.v.outputs.version }}" frameOC.zip SHA256.txt --draft --target $env:GITHUB_SHA --title "frameOC ${{ steps.v.outputs.version }}" --generate-notes
